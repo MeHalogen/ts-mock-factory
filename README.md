@@ -1,5 +1,7 @@
 # ts-mock-factory
 
+![Terminal Demo](./demo.gif)
+
 > **TypeScript Mock Data Generator:** A zero-dependency parser that scans TS interface and type declarations to dynamically generate structured mock JSON datasets.
 
 ---
